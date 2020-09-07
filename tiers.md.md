@@ -2,6 +2,8 @@
 
 Generic tools, weapons and armor will drop from mobs occasionally. These are categorised by their tier, which can be one of the following:
 
+![Item](https://i.imgur.com/RWp4Btc.png)
+
 - Junk
 - Ordinary
 - Unusual
