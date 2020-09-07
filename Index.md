@@ -15,6 +15,6 @@ Wonderhaul is an in-development loot based plugin. These features have been work
 - [Infusions and Ornaments](Sockets)
 - [Tags](Tags)
 - [Relics](Relics)
-- [Collecting Essence](Essence Collection)
+- [Collecting Essence](Essence)
 - [Crates](Crates)
 
