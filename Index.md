@@ -10,7 +10,7 @@ Wonderhaul is an in-development loot based plugin. These features have been work
 
 ### Features
 
-- [Tools, Weapons and Armor](tiers.md)
+- [Tools, Weapons and Armor](Tiers)
 - [Packs](packs.md)
 - [Infusions and Ornaments](wh.sockets.md)
 - [Tags](wh.lexicons.md)
