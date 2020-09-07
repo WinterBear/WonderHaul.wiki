@@ -8,7 +8,7 @@ Lore Tags will drop occasionally from mobs, they can also be found in crates. Th
 
 Color Tags will drop occasionally from mobs, they can also be found in crates. They allow for a player to change the color of the name and lore of an item.
 
-![color tag](https://i.imgur.com/z0hxVYe.png)
+![color tag](https://i.imgur.com/SWa4Nv0.png)
 ![colored item](https://i.imgur.com/lEdT00u.png)
 
 ## Repair Tag
